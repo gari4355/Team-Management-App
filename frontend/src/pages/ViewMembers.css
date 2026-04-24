@@ -1,0 +1,77 @@
+.members-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.4rem;
+}
+
+.member-card {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.member-img-wrap {
+  width: 100%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: #0a0a0f;
+}
+
+.member-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s;
+}
+.member-card:hover .member-img { transform: scale(1.05); }
+
+.member-img-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 5rem;
+  color: #5865f2;
+  background: linear-gradient(135deg, #111118, #1a1a2e);
+}
+
+.member-info {
+  padding: 1rem 1rem 0.5rem;
+  flex: 1;
+}
+
+.member-name {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+.member-role {
+  display: inline-block;
+  background: rgba(88,101,242,0.18);
+  color: #8b97ff;
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.member-roll {
+  color: #7070a0;
+  font-size: 0.82rem;
+}
+
+.member-card-footer { padding: 0.8rem 1rem 1rem; }
+.view-btn { width: 100%; text-align: center; }
+
+.empty-state {
+  text-align: center;
+  padding: 4rem 1rem;
+  color: #7070a0;
+  font-size: 1.1rem;
+}
